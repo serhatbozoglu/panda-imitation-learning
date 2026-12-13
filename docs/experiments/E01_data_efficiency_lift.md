@@ -14,6 +14,6 @@
 | 20 | 23, 30, 30 | 55% |
 | 50 | 38, 43, 42 | 82% |
 
-**Limits:** 5 and 10 demonstrations cannot be told apart. Later demonstrations were recorded by a more practised operator, so quantity and quality are confounded. Three training seeds. The method was chosen using the first 10 demonstrations and validation scenes. The scripted controller solved 50/50 on validation scenes; it has not been run on these test scenes. In 73 of 150 episodes the 50-demonstration policies touched the table at least once.
+**Limits:** 5 and 10 demonstrations cannot be told apart. Later demonstrations were recorded by a more practised operator, so quantity and quality are confounded. Three training seeds. The method was chosen using the first 10 demonstrations and validation scenes. The scripted controller solved 50/50 on validation scenes and 50/50 on these test scenes (results/metrics/lift_test_scripted.json). In 73 of 150 episodes the 50-demonstration policies touched the table at least once.
 
 Reproduce: `train.py --demos N --seed S`, `evaluate.py --split test --checkpoint ...`, `plot_learning_curve.py --split test`.
