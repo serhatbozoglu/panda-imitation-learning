@@ -25,7 +25,7 @@ The project covers the following work:
 
 | Performance indicator | Result |
 |---|---:|
-| Human demonstrations used for training | 50 |
+| Human demonstrations recorded / used for training | 50 / 40 |
 | Demonstration time | ~15 minutes |
 | Success rate, standard workspace | 82% |
 | Success rate, extended workspace | 44% |
@@ -37,7 +37,7 @@ The project covers the following work:
 | Final placement success rate | 100% |
 | First-attempt placement success rate | 94% |
 
-All experiments were conducted in simulation. Results of the learned policy are averaged or pooled over three independent training runs.
+All experiments were conducted in simulation. Results of the learned policy are averaged or pooled over three independent training runs. Each run uses a different random split of the demonstrations, so the runs differ in both initialisation and training data.
 
 ## 3. System Architecture
 
@@ -91,11 +91,11 @@ A keyboard teleoperation interface was developed to record the approach, alignme
 
 The baseline is a Behavior Cloning model that predicts the operator's action from the current state of the robot and the object. Each model was evaluated on 50 validation scenes.
 
-| Demonstrations | Task success rate |
-|---:|---:|
-| 1 | 0% |
-| 5 | 0% |
-| 10 | 0% |
+| Demonstrations | Used for training | Task success rate |
+|---:|---:|---:|
+| 1 | 1 | 0% |
+| 5 | 4 | 0% |
+| 10 | 8 | 0% |
 
 Although the training error decreased, none of the models completed the task autonomously. Likely causes are the accumulation of sequential action errors and states outside the training distribution.
 
@@ -119,7 +119,7 @@ Selected configurations are listed below.
 | **Relative position** | **16 / 16** | **Yes** | **35/63** |
 | Relative position | 32 / 16 | Yes | 30/63 |
 
-Because these scenes were used for model selection, the 35/63 result is optimistic. The results in the following sections were measured on separate test scenes.
+Because these scenes were used for model selection, the 35/63 result is optimistic: re-running the same configuration with a different data split per training run solved 19/63. The results in the following sections were measured on separate test scenes.
 
 | Baseline model, 10 demonstrations | Improved model, 50 demonstrations |
 |---|---|
@@ -131,13 +131,13 @@ Models trained on different numbers of demonstrations were evaluated on the same
 
 ![Learning curve](docs/images/learning_curve.png)
 
-| Demonstrations | Mean success rate |
-|---:|---:|
-| 1 | 0% |
-| 5 | 30% |
-| 10 | 29% |
-| 20 | 55% |
-| 50 | 82% |
+| Demonstrations | Used for training | Mean success rate |
+|---:|---:|---:|
+| 1 | 1 | 0% |
+| 5 | 4 | 30% |
+| 10 | 8 | 29% |
+| 20 | 16 | 55% |
+| 50 | 40 | 82% |
 
 Performance generally improved with more demonstrations, although the results for 5 and 10 demonstrations are indistinguishable. Demonstration quality and the operator's increasing experience may also have influenced the results.
 
@@ -262,6 +262,10 @@ At least 20 consistent demonstrations are recommended for initial training. Each
 | Backspace | Reset the scene |
 | Esc | Emergency stop |
 | Mouse | Camera control |
+| Arrow keys | Tilt the end effector |
+| Enter | End the current attempt |
+| Tab | Return control to the robot (correction mode) |
+| H | Show / hide the help text |
 
 ### Training with Scripted Demonstrations
 
@@ -287,7 +291,7 @@ uv run python scripts/evaluate.py --split test --spread 0.22 --checkpoint CHECKP
 uv run python scripts/correct.py --checkpoint CHECKPOINT
 
 # Retrain with corrective data
-uv run python scripts/train.py --corrections datasets/corrections/lift_spread22.hdf5
+uv run python scripts/train.py --demos 50 --corrections datasets/corrections/lift_spread22.hdf5 --seed 0
 
 # Production cell with the learned policy
 uv run python scripts/cell.py --checkpoint CHECKPOINT
