@@ -1,0 +1,125 @@
+{
+ "controller": "human_operator",
+ "episodes": [
+  {
+   "seed": 200000,
+   "solved": true,
+   "duration_s": 13.5,
+   "collision_steps": 0
+  },
+  {
+   "seed": 200001,
+   "solved": false,
+   "duration_s": 20.0,
+   "collision_steps": 0
+  },
+  {
+   "seed": 200002,
+   "solved": true,
+   "duration_s": 12.0,
+   "collision_steps": 0
+  },
+  {
+   "seed": 200003,
+   "solved": true,
+   "duration_s": 18.25,
+   "collision_steps": 0
+  },
+  {
+   "seed": 200004,
+   "solved": true,
+   "duration_s": 12.35,
+   "collision_steps": 0
+  },
+  {
+   "seed": 200005,
+   "solved": true,
+   "duration_s": 10.85,
+   "collision_steps": 0
+  },
+  {
+   "seed": 200006,
+   "solved": true,
+   "duration_s": 11.8,
+   "collision_steps": 5
+  },
+  {
+   "seed": 200007,
+   "solved": true,
+   "duration_s": 13.9,
+   "collision_steps": 3
+  },
+  {
+   "seed": 200008,
+   "solved": true,
+   "duration_s": 10.45,
+   "collision_steps": 0
+  },
+  {
+   "seed": 200009,
+   "solved": true,
+   "duration_s": 9.9,
+   "collision_steps": 0
+  },
+  {
+   "seed": 200010,
+   "solved": true,
+   "duration_s": 7.05,
+   "collision_steps": 0
+  },
+  {
+   "seed": 200011,
+   "solved": true,
+   "duration_s": 4.05,
+   "collision_steps": 2
+  },
+  {
+   "seed": 200012,
+   "solved": true,
+   "duration_s": 5.75,
+   "collision_steps": 0
+  },
+  {
+   "seed": 200013,
+   "solved": false,
+   "duration_s": 20.0,
+   "collision_steps": 40
+  },
+  {
+   "seed": 200014,
+   "solved": true,
+   "duration_s": 7.55,
+   "collision_steps": 0
+  },
+  {
+   "seed": 200015,
+   "solved": true,
+   "duration_s": 4.55,
+   "collision_steps": 0
+  },
+  {
+   "seed": 200016,
+   "solved": true,
+   "duration_s": 9.3,
+   "collision_steps": 0
+  },
+  {
+   "seed": 200017,
+   "solved": true,
+   "duration_s": 8.85,
+   "collision_steps": 0
+  },
+  {
+   "seed": 200018,
+   "solved": true,
+   "duration_s": 5.4,
+   "collision_steps": 0
+  },
+  {
+   "seed": 200019,
+   "solved": true,
+   "duration_s": 9.25,
+   "collision_steps": 0
+  }
+ ]
+}

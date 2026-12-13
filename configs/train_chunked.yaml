@@ -1,0 +1,14 @@
+# Current method: learns short action sequences from object-relative inputs (ADR-008).
+method: chunked
+features: relative           # where the object is as seen from the hand
+chunk_size: 16               # 0.8 s of actions predicted per decision
+execute_steps: 16            # all of them carried out before deciding again
+input_noise: 0.1             # on normalised inputs; teaches tolerance to small deviations
+hidden_sizes: [256, 256]
+learning_rate: 1.0e-3
+weight_decay: 1.0e-4
+batch_size: 256
+steps: 4000
+eval_every: 40
+validation_fraction: 0.2
+drop_idle: true

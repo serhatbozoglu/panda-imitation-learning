@@ -1,0 +1,23 @@
+# Production cell: one taught skill, several work orders.
+# A new order is only a new entry here: no new demonstrations, no training, no motion code.
+env:
+  env_name: ProductionCell
+  objects: [part0, part1, part2, part3, part4, part5]   # at most 6 parts per order
+  horizon: 1000000000
+  workspace_low: [-0.30, -0.38, 0.805]   # metres, world frame (table top is z = 0.80)
+  workspace_high: [0.30, 0.38, 1.25]
+
+pick_spread: 0.03        # parts stop within +-3 cm of the pick point, as in the lessons
+pick_timeout_s: 20.0     # the limit used in all evaluations
+max_attempts: 3          # afterwards the part is set aside for the human
+
+orders:                  # tray -> number of parts per colour; arrival order is random
+  - name: Sort by colour
+    left: {red: 3}
+    right: {blue: 3}
+  - name: Build two kits
+    left: {red: 1, blue: 1, green: 1}
+    right: {red: 1, blue: 1, green: 1}
+  - name: Rush order, green
+    left: {green: 5}
+    right: {red: 1}

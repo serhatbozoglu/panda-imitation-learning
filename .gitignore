@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[oc]
+*.egg-info
+.venv
+.pytest_cache/
+build/
+dist/
+
+# Recorded lessons, trained networks and films are produced locally
+datasets/
+checkpoints/
+results/videos/
+results/figures/
+*.hdf5
+*.pt
+*.mp4
+MUJOCO_LOG.TXT
+
+# Personal working files, not part of the project
+/_local/
+/-*/
+/.claude/
+/CLAUDE.md
+/docs/development/

@@ -1,0 +1,14 @@
+# First method: plain one-step behavior cloning, kept as the baseline (ADR-008).
+method: bc
+features: absolute           # every pose in world coordinates
+chunk_size: 1                # actions predicted per decision
+execute_steps: 1             # actions carried out before deciding again
+input_noise: 0.0
+hidden_sizes: [256, 256]
+learning_rate: 1.0e-3
+weight_decay: 1.0e-4
+batch_size: 256
+steps: 20000                 # gradient steps, equal for every dataset size so runs are comparable
+eval_every: 200
+validation_fraction: 0.2     # whole episodes, never single time steps
+drop_idle: true              # ignore steps where the operator was only pausing

@@ -1,0 +1,44 @@
+[project]
+name = "panda-imitation-learning"
+version = "0.1.0"
+description = "Teaching a simulated Franka Panda by human demonstration"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Serby" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "h5py>=3.16.0",
+    "imageio>=2.38.2",
+    "imageio-ffmpeg>=0.8.2",
+    "matplotlib>=3.11.2",
+    "mujoco>=3.3.0,<3.4",
+    "numpy>=2.4.6",
+    "pytest>=9.2.0",
+    "pyyaml>=6.0.4",
+    "robosuite>=1.5.1",
+    "scipy>=1.17.1",
+    "torch>=2.11.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+# CUDA build on Linux and Windows (it also runs without a GPU); PyPI build on macOS
+torch = { index = "pytorch", marker = "sys_platform != 'darwin'" }
+
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "gpu: requires a CUDA GPU",
+    "sim: requires MuJoCo/robosuite simulation",
+]

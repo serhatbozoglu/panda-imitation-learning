@@ -1,0 +1,22 @@
+# Keyboard teleoperation feel. Speeds are fractions of the controller's maximum.
+linear_speed: 0.8            # about 0.2 m/s
+angular_speed: 0.5
+fine_factor: 0.3             # multiplier while Shift is held
+smoothing: 0.5               # 0 = instant response; towards 1 = softer starts and stops
+cameras:                     # initial view per task: facing the robot, looking down
+  bins: &box_view
+    lookat: [0.08, 0.02, 0.88]
+    distance: 1.45
+    azimuth: 180.0
+    elevation: -38.0
+  pick_place: *box_view
+  lift:
+    lookat: [0.0, 0.0, 0.88]
+    distance: 1.1
+    azimuth: 180.0
+    elevation: -32.0
+  lift_wide:                 # for watching the robot alone: keeps a straying arm in view
+    lookat: [0.0, 0.0, 1.02]
+    distance: 1.85
+    azimuth: 180.0
+    elevation: -22.0

@@ -1,0 +1,6 @@
+# Task 02 - Pick and Place: move the can from the left bin to its target compartment.
+env_name: PickPlaceCan
+objects: [Can]
+horizon: 800                 # control steps (40 s at 20 Hz)
+workspace_low: [-0.15, -0.55, 0.805]   # metres, world frame (bin floor is z = 0.80)
+workspace_high: [0.35, 0.60, 1.30]

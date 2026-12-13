@@ -1,0 +1,760 @@
+{
+ "controller": "chunked_human_050_fix020_seed1",
+ "runs": [
+  {
+   "seed": 200002,
+   "parts": [
+    {
+     "order": "Sort by colour",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 9.6
+    },
+    {
+     "order": "Sort by colour",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 11.5
+    },
+    {
+     "order": "Sort by colour",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.35
+    },
+    {
+     "order": "Sort by colour",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.45
+    },
+    {
+     "order": "Sort by colour",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.1
+    },
+    {
+     "order": "Sort by colour",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 2,
+     "placed": true,
+     "cycle_s": 39.4
+    },
+    {
+     "order": "Build two kits",
+     "color": "blue",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 11.4
+    },
+    {
+     "order": "Build two kits",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 16.65
+    },
+    {
+     "order": "Build two kits",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 3,
+     "placed": true,
+     "cycle_s": 53.05
+    },
+    {
+     "order": "Build two kits",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 9.25
+    },
+    {
+     "order": "Build two kits",
+     "color": "green",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.15
+    },
+    {
+     "order": "Build two kits",
+     "color": "red",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 13.9
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.85
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.4
+    },
+    {
+     "order": "Rush order, green",
+     "color": "red",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.25
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.0
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 11.25
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.2
+    }
+   ],
+   "duration_s": 300.9,
+   "collision_steps": 246
+  },
+  {
+   "seed": 200003,
+   "parts": [
+    {
+     "order": "Sort by colour",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.7
+    },
+    {
+     "order": "Sort by colour",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 9.9
+    },
+    {
+     "order": "Sort by colour",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 18.45
+    },
+    {
+     "order": "Sort by colour",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 15.95
+    },
+    {
+     "order": "Sort by colour",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 11.85
+    },
+    {
+     "order": "Sort by colour",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 16.8
+    },
+    {
+     "order": "Build two kits",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 16.3
+    },
+    {
+     "order": "Build two kits",
+     "color": "blue",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.05
+    },
+    {
+     "order": "Build two kits",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 9.3
+    },
+    {
+     "order": "Build two kits",
+     "color": "red",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.05
+    },
+    {
+     "order": "Build two kits",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.05
+    },
+    {
+     "order": "Build two kits",
+     "color": "green",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.6
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 23.6
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 15.65
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 2,
+     "placed": true,
+     "cycle_s": 30.55
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 12.0
+    },
+    {
+     "order": "Rush order, green",
+     "color": "red",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 11.8
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.7
+    }
+   ],
+   "duration_s": 284.6,
+   "collision_steps": 104
+  },
+  {
+   "seed": 200004,
+   "parts": [
+    {
+     "order": "Sort by colour",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 13.05
+    },
+    {
+     "order": "Sort by colour",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 12.0
+    },
+    {
+     "order": "Sort by colour",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.55
+    },
+    {
+     "order": "Sort by colour",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 11.05
+    },
+    {
+     "order": "Sort by colour",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.5
+    },
+    {
+     "order": "Sort by colour",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.1
+    },
+    {
+     "order": "Build two kits",
+     "color": "blue",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 14.55
+    },
+    {
+     "order": "Build two kits",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 12.7
+    },
+    {
+     "order": "Build two kits",
+     "color": "green",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 13.35
+    },
+    {
+     "order": "Build two kits",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 19.75
+    },
+    {
+     "order": "Build two kits",
+     "color": "red",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 14.3
+    },
+    {
+     "order": "Build two kits",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 12.25
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.7
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.7
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 14.2
+    },
+    {
+     "order": "Rush order, green",
+     "color": "red",
+     "tray": "right",
+     "attempts": 2,
+     "placed": true,
+     "cycle_s": 26.65
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 14.55
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 13.85
+    }
+   ],
+   "duration_s": 274.75,
+   "collision_steps": 65
+  },
+  {
+   "seed": 200005,
+   "parts": [
+    {
+     "order": "Sort by colour",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.9
+    },
+    {
+     "order": "Sort by colour",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 14.2
+    },
+    {
+     "order": "Sort by colour",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 2,
+     "placed": true,
+     "cycle_s": 43.2
+    },
+    {
+     "order": "Sort by colour",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 11.2
+    },
+    {
+     "order": "Sort by colour",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.75
+    },
+    {
+     "order": "Sort by colour",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 13.45
+    },
+    {
+     "order": "Build two kits",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.45
+    },
+    {
+     "order": "Build two kits",
+     "color": "blue",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 22.55
+    },
+    {
+     "order": "Build two kits",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 12.25
+    },
+    {
+     "order": "Build two kits",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 20.15
+    },
+    {
+     "order": "Build two kits",
+     "color": "red",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.25
+    },
+    {
+     "order": "Build two kits",
+     "color": "green",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.4
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 11.0
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.65
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 20.4
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 20.55
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 11.85
+    },
+    {
+     "order": "Rush order, green",
+     "color": "red",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.85
+    }
+   ],
+   "duration_s": 305.2,
+   "collision_steps": 29
+  },
+  {
+   "seed": 200006,
+   "parts": [
+    {
+     "order": "Sort by colour",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 11.75
+    },
+    {
+     "order": "Sort by colour",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 9.7
+    },
+    {
+     "order": "Sort by colour",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 9.85
+    },
+    {
+     "order": "Sort by colour",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.55
+    },
+    {
+     "order": "Sort by colour",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 2,
+     "placed": true,
+     "cycle_s": 31.5
+    },
+    {
+     "order": "Sort by colour",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 13.5
+    },
+    {
+     "order": "Build two kits",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.5
+    },
+    {
+     "order": "Build two kits",
+     "color": "green",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.25
+    },
+    {
+     "order": "Build two kits",
+     "color": "red",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.15
+    },
+    {
+     "order": "Build two kits",
+     "color": "blue",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 11.05
+    },
+    {
+     "order": "Build two kits",
+     "color": "blue",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 21.2
+    },
+    {
+     "order": "Build two kits",
+     "color": "red",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 19.65
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.25
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 10.4
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 9.3
+    },
+    {
+     "order": "Rush order, green",
+     "color": "red",
+     "tray": "right",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 9.5
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 2,
+     "placed": true,
+     "cycle_s": 32.05
+    },
+    {
+     "order": "Rush order, green",
+     "color": "green",
+     "tray": "left",
+     "attempts": 1,
+     "placed": true,
+     "cycle_s": 15.55
+    }
+   ],
+   "duration_s": 288.8,
+   "collision_steps": 31
+  }
+ ]
+}
