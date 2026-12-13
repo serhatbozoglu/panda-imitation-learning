@@ -18,7 +18,7 @@ dependencies = [
     "numpy>=2.4.6",
     "pytest>=9.2.0",
     "pyyaml>=6.0.4",
-    "robosuite>=1.5.1",
+    "robosuite==1.5.1",
     "scipy>=1.17.1",
     "torch>=2.11.0",
 ]
